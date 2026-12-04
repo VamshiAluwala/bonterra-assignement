@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "community-bridge-funding": {
+      "type": "http",
+      "url": "https://cbfund.example.org/mcp"
+    }
+  }
+}

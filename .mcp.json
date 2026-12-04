@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "cb-case-worker": {
+      "command": ".venv/bin/python",
+      "args": ["main.py"],
+      "env": { "CB_STAFF_ID": "cb-case-1" }
+    },
+    "cb-program-manager": {
+      "command": ".venv/bin/python",
+      "args": ["main.py"],
+      "env": { "CB_STAFF_ID": "cb-pm-1" }
+    },
+    "cb-finance": {
+      "command": ".venv/bin/python",
+      "args": ["main.py"],
+      "env": { "CB_STAFF_ID": "cb-fin-1" }
+    }
+  }
+}
